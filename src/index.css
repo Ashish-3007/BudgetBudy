@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  /* Colors */
+  --text-primary: #f0f0f0;
+  --text-secondary: #a8b0bf;
+  --background: #171c26;
+  --surface: #1e2430;
+  --surface-elevated: #252c3a;
+  
+  --primary: #ce5803;   /* Actions */
+  --secondary: #325762; /* Structure */
+  --accent: #4c7665;    /* Positive */
+  
+  --danger: #d9534f;    /* Overspending */
+  --warning: #f0ad4e;   /* Alerts */
+
+  /* Spacing Grid (8pt) */
+  --space-micro: 4px;
+  --space-tight: 8px;
+  --space-std: 16px;
+  --space-section: 24px;
+  --space-major: 32px;
+
+  /* Typography */
+  --font-family: 'Roboto', sans-serif;
+  --font-h1: 28px;
+  --font-h2: 20px;
+  --font-body: 16px;
+  --font-caption: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Classes */
+h1 {
+  font-size: var(--font-h1);
+  font-weight: 700;
+  margin-bottom: var(--space-tight);
+}
+
+h2 {
+  font-size: var(--font-h2);
+  font-weight: 500;
+  margin-bottom: var(--space-tight);
+}
+
+p {
+  font-size: var(--font-body);
+  font-weight: 400;
+}
+
+.caption {
+  font-size: var(--font-caption);
+  color: var(--text-secondary);
+}
+
+.bold { font-weight: 700; }
+.medium { font-weight: 500; }
+.regular { font-weight: 400; }
+
+/* Layout - Mobile First App Container */
+#root {
+  max-width: 420px; /* Mobile width cap */
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: var(--background);
+  position: relative;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Utilities */
+.text-danger { color: var(--danger); }
+.text-accent { color: var(--accent); }
+.text-warning { color: var(--warning); }
+.text-primary-color { color: var(--primary); }
+.text-secondary { color: var(--text-secondary); }
+
+.bg-surface { background-color: var(--surface); }
+.bg-surface-elevated { background-color: var(--surface-elevated); }
+
+.flex { display: flex; }
+.flex-col { display: flex; flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.gap-micro { gap: var(--space-micro); }
+.gap-tight { gap: var(--space-tight); }
+.gap-std { gap: var(--space-std); }
+
+.p-std { padding: var(--space-std); }
+.pb-std { padding-bottom: var(--space-std); }
+.mb-std { margin-bottom: var(--space-std); }
+.mb-section { margin-bottom: var(--space-section); }
+.mt-std { margin-top: var(--space-std); }
+.mt-section { margin-top: var(--space-section); }

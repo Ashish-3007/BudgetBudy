@@ -1,0 +1,27 @@
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-std);
+  width: 100%;
+}
+
+.keypad-btn {
+  background-color: var(--surface);
+  border: none;
+  border-radius: 16px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family);
+  font-size: var(--font-h1);
+  font-weight: 500;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background-color 0.1s ease, transform 0.1s ease;
+}
+
+.keypad-btn:active {
+  background-color: var(--surface-elevated);
+  transform: scale(0.95);
+}
